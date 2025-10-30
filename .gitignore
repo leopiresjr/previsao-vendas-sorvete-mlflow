@@ -1,0 +1,10 @@
+# Pastas de ambiente
+venv/
+__pycache__/
+
+# Artefatos e logs do ML/MLOps
+mlruns/
+models/
+
+# Dados (opcional, mas bom para privacidade)
+data/*.csv
